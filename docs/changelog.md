@@ -11,6 +11,7 @@
 - Refactored the code
 
 API: 5.63
+
 Based on novelibre 5.63.2
 
 
@@ -21,6 +22,7 @@ Based on novelibre 5.63.2
 - Refactored the code for better maintainability.
 
 API: 5.55
+
 Based on novelibre 5.55.10
 
 
@@ -29,6 +31,7 @@ Based on novelibre 5.55.10
 - Refactored the code for better maintainability.
 
 API: 5.50
+
 Based on novelibre 5.50.0
 
 
@@ -37,6 +40,7 @@ Based on novelibre 5.50.0
 - Using the toolbar and menu methods provided with novelibre 5.44.
 
 API: 5.44
+
 Based on novelibre 5.44.3
 
 
@@ -45,6 +49,7 @@ Based on novelibre 5.44.3
 - Under Linux, the *idle3* package is no longer needed for displaying tooltips.
 
 API: 5.35
+
 Based on novelibre 5.35.1
 
 
@@ -55,6 +60,7 @@ Based on novelibre 5.35.1
 - Reformatted the code according to PEP-8.
 
 API: 5.27
+
 Based on novelibre 5.29.2 (5.30.0)
 
 
@@ -65,6 +71,7 @@ Update for novelibre 5.27.
 - Processing Section.viewpoint.
 
 API: 5.27
+
 Based on novelibre 5.27.0
 
 
@@ -75,6 +82,7 @@ Based on novelibre 5.27.0
 - Reformatted parts of the code according to PEP-8.
 
 API: 5.0
+
 Based on novelibre 5.26.4
 
 
@@ -83,6 +91,7 @@ Based on novelibre 5.26.4
 - Disabling the toolbar button when closing the project.
 
 API: 5.0
+
 Based on novelibre 5.16.3
 
 
@@ -91,6 +100,7 @@ Based on novelibre 5.16.3
 - Refactored the code for better maintainability.
 
 API: 5.0
+
 Based on novelibre 5.16.2
 
 
@@ -99,6 +109,7 @@ Based on novelibre 5.16.2
 - Making the resizing of the window smoother on low-end systems.
 
 API: 5.0
+
 Based on novelibre 5.11.0
 
 
@@ -110,6 +121,7 @@ Based on novelibre 5.11.0
   To make this take effect, you may want to delete `statistics.ini` in the `.novx/config` directory. 
 
 API: 5.0
+
 Based on novelibre 5.11.0
 
 
@@ -118,6 +130,7 @@ Based on novelibre 5.11.0
 - Handling zero division error in case there are no words. 
 
 API: 5.0
+
 Based on novelibre 5.6.0
 
 
@@ -127,6 +140,7 @@ Based on novelibre 5.6.0
 - Refactored for more efficiency. 
 
 API: 5.0
+
 Based on novelibre 5.6.0
 
 
@@ -135,6 +149,7 @@ Based on novelibre 5.6.0
 - Secured the calculation against overflow. 
 
 API: 5.0
+
 Based on novelibre 5.6.0
 
 
@@ -155,6 +170,7 @@ Library update:
 - Refactor the code for better maintainability.
 
 API: 5.0
+
 Based on novelibre 5.0.28
 
 ### Version 0.2.4
@@ -169,15 +185,17 @@ Based on apptk 2.2.0
 
 - Provide localized help link.
 
-Based on apptk 1.1.0
 Compatibility: novelibre version 4.11 API
+
+Based on apptk 1.1.0
 
 ### Version 0.2.2
 
 - Update the help link.
 
-Based on apptk 1.1.0
 Compatibility: novelibre version 4.11 API
+
+Based on apptk 1.1.0
 
 ### Version 0.2.1
 
@@ -185,15 +203,17 @@ Compatibility: novelibre version 4.11 API
 - Change the window title.
 - Refactor.
 
-Based on apptk 1.1.0
 Compatibility: novelibre version 4.11 API
+
+Based on apptk 1.1.0
 
 ### Version 0.2.0
 
 - Select tree elements on double-click.
 
-Based on apptk 1.1.0
 Compatibility: novelibre version 4.11 API
+
+Based on apptk 1.1.0
 
 ### Version 0.1.0
 
@@ -203,5 +223,6 @@ TODO:
 - Enable vertical scrolling.
 - Keep the "Close" button when shrinking the window. 
 
-Based on apptk 1.1.0
 Compatibility: novelibre version 4.11 API
+
+Based on apptk 1.1.0
